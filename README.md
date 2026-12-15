@@ -2,6 +2,13 @@
 
 Rumah Sakit di Kabupaten Malang. (2026). Data kunjungan harian rumah sakit, 1 Januari 2023–12 Oktober 2026. Data internal, tidak dipublikasikan.
 
+# Perbandingan regARIMA dan Random Forest untuk Peramalan Kunjungan Harian Rumah Sakit
+
+## Kode
+
+- Notebook: [Progress 1.ipynb](Progress%201.ipynb)
+- Google Colab: https://colab.research.google.com/drive/1dDlBHpwlRAEcyj1mURYaoBGG4E4AqOtj?usp=sharing
+
 ## Daftar pustaka
 
 Breiman, L. (2001). Random forests. *Machine Learning, 45*(1), 5–32. https://doi.org/10.1023/A:1010933404324
